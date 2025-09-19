@@ -1,0 +1,6 @@
+# created by virtualenv automatically
+.venv
+.idea
+.env
+technical_task.pdf
+project_structure.txt
